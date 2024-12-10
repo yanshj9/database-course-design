@@ -91,7 +91,7 @@
 
 功能模块设计图如图所示。
 
-![img](design\2.3功能模块设计.drawio.svg)
+![img](design/2.3功能模块设计.drawio.svg)
 
 ### 3. 详细设计
 
@@ -108,7 +108,6 @@
 账号管理：账号ID（serial主键非空）、账号昵称（varchar20，非空）、账号密码（varchar50，非空）、权限等级（int非空）、姓名（varchar20）、性别（boolean）、联系方式（varchar20）、备注（varchar50）。
 
 例如密码可以使用 Python 的 `bcrypt`库加密：
-
 
 ```python
 import bcrypt
@@ -211,9 +210,9 @@ CREATE TABLE accounts (
 
 实体关系图，如下图所示：
 
-![img](design\3.1E-R图.drawio.svg)
+![img](design/3.1E-R图.drawio.svg)
 
-![img](design\3.1E-R图.pgsql.pgerd.png)
+![img](design/3.1E-R图.pgsql.pgerd.png)
 
 #### 3.2 数据库模式
 
@@ -258,15 +257,21 @@ CREATE TABLE accounts (
 
 登录界面：
 
-![img](design\3.4用户界面.登录界面.drawio.svg)
+![img](design/3.4用户界面.登录界面.drawio.svg)
 
 系统界面：
 
-![img](design\3.4用户界面.系统界面.drawio.svg)
+![img](design/3.4用户界面.系统界面.drawio.svg)
 
 ### 4. 调试与运行结果及存在的主要问题
 
-#### 4.1
+#### 4.1 前后端跨域问题
+
+浏览器为保护数据，只在协议、域名、端口号一致情况下允许访问，这时就需要跨域了。
+
+跨域解决方式：第一种，开发环境中配置服务器代理，部署到服务器后在nginx上配置代理；第二种，使用CORS。
+
+我们使用的是CORS解决跨域问题。
 
 #### 4.2
 
