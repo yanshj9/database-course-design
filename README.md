@@ -258,7 +258,7 @@ CREATE TABLE accounts (
 
 登录界面：
 
-![img](design\3.4用户界面.登录界面.drawio.svg)
+![img](.\design\3.4用户界面.登录界面.drawio.svg)
 
 系统界面：
 
