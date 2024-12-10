@@ -85,7 +85,7 @@
 
 采取前后端分离的设计方式,整体上系统结构如下所示。
 
-![img](design\2.2系统结构设计.drawio.svg)
+![img](design/2.2系统结构设计.drawio.svg)
 
 #### 2.3 功能模块设计
 
@@ -258,7 +258,7 @@ CREATE TABLE accounts (
 
 登录界面：
 
-![img](.\design\3.4用户界面.登录界面.drawio.svg)
+![img](design\3.4用户界面.登录界面.drawio.svg)
 
 系统界面：
 
