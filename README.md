@@ -2,7 +2,7 @@
 
 ## 介绍
 
-中山大学大三数据库课程设计开发项目，由 ysj 和 yzy 两人，基于 Postgresql 数据库和 Vue 前端开发软件，实现一个超市库存管理系统。
+中山大学大三数据库课程设计开发项目，由 ysj 和 ycy 两人，基于 Postgresql 数据库和 Vue 前端开发软件，实现一个超市库存管理系统。
 本项目于2025年1月6日开源。
 
 ## 课程设计目的
@@ -52,15 +52,16 @@
 * 操作系统：Windows11
 * 数据库管理系统：PostgreSQL
 * 使用的工具：SQL 客户端工具 pgAdmin4
-* 前端开发工具：Vue
-* 开发模式：git
+* 前端开发工具：Vue3 + elementPlus
+* 后端开发工具：nodejs + express
+* 开发模式：git，代码地址为 [超市库存管理系统](https://gitee.com/yanshj9/database-course-design)
 
 #### 1.4 同组人员及分工
 
-项目小组包括两人，ysj 和 yzy。分工如下：
+项目小组包括两人，ysj 和 ycy。分工如下：
 
 * ysj（学号为X）：参与系统的设计，包括需求分析、设计系统结构图、系统功能模块图、E-R 图、数据库模式、数据库的保护、用户界面，主要负责前端开发，并参与后端部分代码开发设计。
-* yzy（学号为X）：参与系统的设计，包括需求分析、设计系统结构图、系统功能模块图、E-R 图、数据库模式、数据库的保护、用户界面，主要负责后端开发，并参与前端部分代码开发设计。
+* ycy（学号为X）：参与系统的设计，包括需求分析、设计系统结构图、系统功能模块图、E-R 图、数据库模式、数据库的保护、用户界面，主要负责后端开发，并参与前端部分代码开发设计。
 
 ### 2. 概要设计
 
@@ -68,19 +69,200 @@
 
 #### 2.1 系统需求分析
 
+账号管理方式：设计超级管理员和普通管理员两种身份。普通管理员可以进行一些实际管理操作；超级管理员可以额外管理普通管理员账号，包括查询、修改、添加、删除功能。
+
+员工信息管理：实现超级管理员对普通管理员账号的一系列操作，包括查询、修改、添加、删除功能。此项只对超级管理员开放。
+
+商品信息管理：实现商品信息的查询、修改、添加、删除。
+
+进货管理：实现商品进货信息的查询、修改、添加。
+
+销售管理：实现商品销售信息的查询、修改、添加。
+
+库存管理：实现商品库存信息的查询、预警、修改（设置预警阈值）。
+
 #### 2.2 系统结构设计
 
+采取前后端分离的设计方式,整体上系统结构如下所示。
+
+![img](design\2.2系统结构设计.drawio.svg)
+
 #### 2.3 功能模块设计
+
+功能模块设计图如图所示。
+
+![img](design\2.3功能模块设计.drawio.svg)
 
 ### 3. 详细设计
 
 #### 3.1 E-R 图
 
+商品信息管理：商品ID（serial 主键非空）、名称（varchar50，非空唯一）、类型（varchar50，非空）、备注（varchar50）。
+
+进货管理：进货单号（serial主键非空）、商品ID（外键非空）、进货价格（decimal（10，2），非空）、进货数量(int,非空，大于等于0)、进货费用（decimal（10，2），非空，计算列）、进货时间（timestamp非空）、备注（varchar50）。
+
+销售管理：销售单号（serial主键非空）、商品ID（外键非空）、销售价格（decimal（10，2），非空）、销售数量(int,非空，大于等于0)、销售费用（decimal（10，2），非空，计算列）、销售时间（timestamp非空）、备注（varchar50）。
+
+库存管理：商品ID（外键非空）、库存数量（int非空，大于等于0）、预警阈值（int非空，大于等于0）、库存状态（varchar5）、备注（varchar50）。
+
+账号管理：账号ID（serial主键非空）、账号昵称（varchar20，非空）、账号密码（varchar50，非空）、权限等级（int非空）、姓名（varchar20）、性别（boolean）、联系方式（varchar20）、备注（varchar50）。
+
+例如密码可以使用 Python 的 `bcrypt`库加密：
+
+
+```python
+import bcrypt
+
+#存储加密密码
+password = "user_password".encode('utf-8')
+hashed_password = bcrypt.hashpw(password, bcrypt.gensalt())
+
+entered_password = "user_entered_password".encode('utf-8')
+if bcrypt.checkpw(entered_password, stored_hashed_password):
+    # 密码正确，登录成功
+    pass
+else:
+    # 密码错误
+    pass
+```
+
+具体代码如下所示：
+
+```pgsql
+CREATE TABLE goods (
+    -- 商品ID，设置为主键，不能为空，自增长（在PostgreSQL中使用SERIAL类型实现自增长）
+    goods_id SERIAL PRIMARY KEY,
+    -- 商品名称，非空且唯一，长度为50的字符串
+    goods_name VARCHAR(50) NOT NULL UNIQUE,
+    -- 商品类型，非空，长度为50的字符串
+    goods_type VARCHAR(50) NOT NULL,
+    -- 备注信息，长度为50的字符串，可为空（如果不需要备注可不填）
+    remarks VARCHAR(50)
+);
+CREATE TABLE purchase (
+    -- 进货单号，主键，自增长
+    purchase_id SERIAL PRIMARY KEY,
+    -- 商品ID，外键关联商品信息管理表中的商品ID，不能为空，确保进货的商品是已存在的商品
+    goods_id INT NOT NULL,
+    -- 进货价格，不能为空，精确到小数点后2位，总长度10位数字
+    purchase_price DECIMAL(10, 2) NOT NULL,
+    -- 进货数量，不能为空，大于等于0，用于记录每次进货的商品数量
+    purchase_quantity INT NOT NULL CHECK (purchase_quantity >= 0),
+    -- 进货费用，设置为计算列，通过进货价格乘以进货数量得出，方便查询每次进货的总费用，且保证数据一致性
+    purchase_cost DECIMAL(10, 2) GENERATED ALWAYS AS (purchase_price * purchase_quantity) STORED,
+    -- 进货时间，记录进货操作发生的时间，默认为当前时间
+    purchase_time TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    -- 备注信息，可为空
+    remarks VARCHAR(50),
+    -- 设置外键约束，关联到goods表的goods_id字段，确保数据完整性
+    FOREIGN KEY (goods_id) REFERENCES goods(goods_id)
+);
+CREATE TABLE sales (
+    -- 销售单号，主键，自增长
+    sales_id SERIAL PRIMARY KEY,
+    -- 商品ID，外键关联商品信息管理表中的商品ID，不能为空
+    goods_id INT NOT NULL,
+    -- 销售价格，不能为空，精确到小数点后2位，总长度10位数字
+    sales_price DECIMAL(10, 2) NOT NULL,
+    -- 销售数量，不能为空，大于等于0，记录每次销售的商品数量
+    sales_quantity INT NOT NULL CHECK (sales_quantity >= 0),
+    -- 销售费用，计算列，通过销售价格乘以销售数量得出，确保数据准确性和一致性
+    sales_cost DECIMAL(10, 2) GENERATED ALWAYS AS (sales_price * sales_quantity) STORED,
+    -- 销售时间，记录销售操作发生的时间，默认为当前时间
+    sales_time TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    -- 备注信息，可为空
+    remarks VARCHAR(50),
+    -- 外键约束，关联到goods表的goods_id字段
+    FOREIGN KEY (goods_id) REFERENCES goods(goods_id)
+);
+CREATE TABLE stock (
+    -- 商品ID，外键关联商品信息管理表中的商品ID，作为主键，确保每条库存记录对应唯一的商品
+    goods_id INT PRIMARY KEY NOT NULL,
+    -- 库存数量，不能为空，大于等于0，实时记录商品当前的库存数量
+    stock_quantity INT NOT NULL CHECK (stock_quantity >= 0),
+    -- 预警阈值，不能为空，大于等于0，用于设置库存预警的数量界限
+    warning_threshold INT NOT NULL CHECK (warning_threshold >= 0),
+    -- 库存状态，长度为5的字符串，可根据库存数量和预警阈值的比较来更新状态，例如 '充足'、'紧张'、'缺货' 等
+    stock_status VARCHAR(5),
+    -- 备注信息，可为空
+    remarks VARCHAR(50),
+    -- 外键约束，关联到goods表的goods_id字段
+    FOREIGN KEY (goods_id) REFERENCES goods(goods_id)
+);
+CREATE TABLE accounts (
+    -- 账号ID，主键，自增长
+    account_id SERIAL PRIMARY KEY,
+    -- 账号昵称，非空，长度为20的字符串，方便识别不同账号
+    account_nickname VARCHAR(20) NOT NULL,
+    -- 账号密码，非空，长度为50的字符串，实际应用中应存储加密后的密码，这里先按设计定义类型，后续在业务逻辑层处理加密
+    account_password VARCHAR(50) NOT NULL,
+    -- 权限等级，整数类型，非空，可根据具体业务定义不同等级对应的权限，例如1表示普通管理员，0表示超级管理员等
+    permission_level INT NOT NULL,
+    -- 姓名，长度为20的字符串，可为空（如果不是必填项）
+    full_name VARCHAR(20),
+    -- 性别，布尔类型，方便表示男女两种性别，可为空（如果非必填）
+    gender BOOLEAN,
+    -- 联系方式，长度为20的字符串，可为空（比如手机号等联系方式不是必须填写时）
+    contact_info VARCHAR(20),
+    -- 备注信息，可为空
+    remarks VARCHAR(50)
+);
+```
+
+实体关系图，如下图所示：
+
+![img](design\3.1E-R图.drawio.svg)
+
+![img](design\3.1E-R图.pgsql.pgerd.png)
+
 #### 3.2 数据库模式
+
+3NF的关系模式:
+
+1. 属性不可分割，即每个属性都是不可分割的原子项。
+2. 不存在部分依赖，即非主属性必须完全依赖于主属性。
+3. 不存在传递依赖，即非主属性不能与非主属性之间有依赖关系，非主属性必须直接依赖于主属性，不能间接依赖主属性。
+
+根据上面的E-R图，可以看出这个数据库模式是符合3NF的关系模式的。
+
+进货信息、销售信息、库存信息都完全依赖主键，不存在通过商品ID传递依赖其他非主属性的情况，且账号信息是独立的。
 
 #### 3.3 数据库的保护
 
+##### 3.3.1 安全性
+
+* 用户认证：用户需要登录才能访问系统，分为超级管理员和普通管理员两类。
+* 数据加密：在客户端与数据库服务器之间的数据传输过程中，采用加密协议，如 SSL/TLS 加密，确保数据在网络传输过程中的保密性和完整性，防止数据被窃取或篡改。
+* 存储加密：对数据库中的敏感数据，如供应商信息、进货价格等，进行加密存储。即使数据库文件被非法获取，攻击者也难以直接获取明文数据。
+* 访问控制：IP设置和防火墙配置。
+* 审计：启用数据库的审计功能，对用户的所有数据库操作进行记录，包括登录时间、操作类型、操作对象等信息。这些审计日志可用于事后追踪和分析，及时发现异常操作。
+* 监控：采用数据库监控工具，实时监控数据库的运行状态、用户连接情况、系统资源使用情况等。一旦发现异常活动，如大量异常查询或频繁的登录失败尝试，及时发出警报并采取相应措施。
+
+##### 3.3.2 完整性
+
+* 实体完整性：为每个数据表中的关键实体定义主键，具有唯一性和非空性，确保表中的每一条记录都能被唯一标识，防止出现重复记录。
+* 参照完整性：
+  * 具有关联关系的表之间建立外键约束，如在库存表中设置商品 ID 作为外键，参照商品表中的商品 ID；当对主表进行操作时，通过外键约束保证从表数据的一致性。
+  * 且根据业务需求，合理设置外键的级联操作，如级联更新或级联删除。
+* 域完整性：
+  * 数据类型约束：为每个字段定义合适的数据类型，如整数、字符串、日期等，并设置相应的长度和精度限制。
+  * 非空约束：对必填字段设置非空约束，确保这些字段在插入或更新记录时必须有值，避免出现空值导致的数据不完整或业务逻辑错误。
+  * 默认值设置：为一些字段设置默认值，如商品的默认库存数量为 0、订单的默认状态为 “未处理” 等。在插入新记录时，如果未明确指定这些字段的值，将使用默认值，保证数据的完整性。
+* 并发控制：
+  * 事务处理：在对数据库进行插入、更新或删除等操作时，使用事务进行封装。事务具有原子性、一致性、隔离性和持久性（ACID）特性，确保一组相关操作要么全部成功，要么全部失败，避免数据不一致的情况发生。
+  * 锁机制：采用适当的锁机制来控制并发访问，如行级锁、表级锁等。当多个用户同时访问和修改同一数据时，通过锁机制保证数据的一致性和完整性，防止数据冲突。
+
 #### 3.4 用户界面
+
+用户界面设计如下所示：
+
+登录界面：
+
+![img](design\3.4用户界面.登录界面.drawio.svg)
+
+系统界面：
+
+![img](design\3.4用户界面.系统界面.drawio.svg)
 
 ### 4. 调试与运行结果及存在的主要问题
 
@@ -101,3 +283,15 @@ X
 #### 5.3 系统可改进地方
 
 ### 参考文献
+
+[库存管理系统](https://blog.csdn.net/m0_57002951/article/details/123246913)
+
+[高校成绩管理系统](https://blog.csdn.net/m0_53112875/article/details/124891844)
+
+[火车票管理系统](https://blog.csdn.net/qq_66725576/article/details/128789547)
+
+[三大范式](https://blog.csdn.net/ddzzz_/article/details/119277573)
+
+[在你的 React 应用程序中开始使用PostgreSQL](https://devpress.csdn.net/postgresql/62f97b7a7e6682346618d2f9.html)
+
+[首页 – Node Postgres 中文网 (nodejs.cn)](https://pg.nodejs.cn/)

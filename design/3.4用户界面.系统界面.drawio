@@ -1,0 +1,157 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="25.0.2">
+  <diagram name="第 1 页" id="tAXqD4Yxgl15g73Bon45">
+    <mxGraphModel dx="1221" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n8mztY8476mRSINPE1rM-1" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="70" width="875" height="470" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-5" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="80" width="860" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-6" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="160" width="110" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-7" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="90" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-8" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="840" y="90" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-9" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="950" y="90" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-10" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="160" width="720" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-11" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="230" width="730" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-12" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-13" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-14" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-15" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="930" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-16" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="730" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-17" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="160" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-18" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="210" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-20" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="260" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-21" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="360" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-22" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="310" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-24" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="410" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-25" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="460" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-26" value="&lt;h1&gt;超市库存管理系统&lt;/h1&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="210" y="100" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-27" value="&lt;h1&gt;用户名&lt;/h1&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="100" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-28" value="&lt;h1&gt;退出&lt;/h1&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="960" y="100" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-29" value="&lt;h2&gt;首页&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="240" y="170" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-30" value="&lt;h2&gt;个人信息&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="230" y="220" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-31" value="&lt;h2&gt;商品信息管理&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="210" y="270" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-32" value="&lt;h2&gt;进货管理&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="210" y="320" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-33" value="&lt;h2&gt;销售管理&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; text-wrap: nowrap; background-color: initial; font-weight: normal;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%26lt%3Bh2%26gt%3B%E8%BF%9B%E8%B4%A7%E7%AE%A1%E7%90%86%26lt%3B%2Fh2%26gt%3B%22%20style%3D%22text%3Bhtml%3D1%3Balign%3Dcenter%3BverticalAlign%3Dmiddle%3BwhiteSpace%3Dwrap%3Brounded%3D0%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22207.5%22%20y%3D%22320%22%20width%3D%22115%22%20height%3D%2230%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="210" y="370" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-34" value="&lt;h2&gt;库存管理&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="210" y="420" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-35" value="&lt;h2&gt;员工信息管理&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="210" y="470" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-36" value="&lt;h2&gt;查询条件&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="330" y="180" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-37" value="&lt;h2&gt;查询条件&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="470" y="180" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-38" value="&lt;h2&gt;查询条件&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="600" y="180" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-39" value="&lt;h2&gt;查询条件&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="740" y="180" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-41" value="&lt;h2&gt;查询&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="960" y="180" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-42" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="460" width="710" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-43" value="&lt;h2&gt;共有...页&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="470.63" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-45" value="&lt;h2&gt;上一页&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="470" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-48" value="&lt;h2&gt;下一页&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="470" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-50" value="&lt;h2&gt;1&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="470" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-51" value="&lt;h2&gt;2&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="470" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-52" value="&lt;h2&gt;...&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="710" y="470" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-53" value="&lt;h2&gt;10&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="470.63" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-54" value="&lt;h2&gt;跳转&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="990" y="473.13" width="60" height="37.5" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-57" value="&lt;h2&gt;输入&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="920" y="471.88" width="60" height="38.75" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-60" value="&lt;h2&gt;查询结果&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="250" width="720" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-61" value="&lt;h2&gt;查询结果&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="290" width="720" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-62" value="&lt;h2&gt;查询结果&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="330" width="720" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n8mztY8476mRSINPE1rM-63" value="&lt;h2&gt;查询结果&lt;/h2&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="370" width="720" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
