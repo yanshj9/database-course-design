@@ -1,0 +1,182 @@
+[
+  {
+    "account_nickname": "superadmin",
+    "account_password": "superpassword",
+    "permission_level": 0,
+    "full_name": "超级管理员",
+    "gender": true,
+    "contact_info": "1234567890",
+    "remarks": "系统管理员"
+  },
+  {
+    "account_nickname": "Holly9",
+    "account_password": "eRMw_kc8KI9KQki",
+    "permission_level": 1,
+    "full_name": "Tracey Murazik",
+    "gender": false,
+    "contact_info": "1-428-412-3728",
+    "remarks": "Sed in sunt iste velit."
+  },
+  {
+    "account_nickname": "Melody22",
+    "account_password": "h1hLiQe6XX_fP9S",
+    "permission_level": 1,
+    "full_name": "Lynne Mueller",
+    "gender": false,
+    "contact_info": "509-764-3557 x98532",
+    "remarks": "Recusandae voluptatem soluta qui veritatis vitae m"
+  },
+  {
+    "account_nickname": "Cristal.Kozey",
+    "account_password": "TkymlpJSoQfNakW",
+    "permission_level": 1,
+    "full_name": "Cesar Towne",
+    "gender": true,
+    "contact_info": "(375) 819-5113",
+    "remarks": "Quis enim recusandae nihil non doloribus odio."
+  },
+  {
+    "account_nickname": "Joe_Weber",
+    "account_password": "W4lrU9VyX656_bS",
+    "permission_level": 1,
+    "full_name": "Everett Howell",
+    "gender": false,
+    "contact_info": "1-417-441-6481 x0281",
+    "remarks": "Vel vero sint cupiditate quisquam."
+  },
+  {
+    "account_nickname": "Omer_Rolfson",
+    "account_password": "fly6WNhQ3_xlXMN",
+    "permission_level": 1,
+    "full_name": "Marian McGlynn",
+    "gender": false,
+    "contact_info": "942-808-1276 x82258",
+    "remarks": "Dolore doloremque commodi magni corporis temporibu"
+  },
+  {
+    "account_nickname": "Vincenzo.Botsford83",
+    "account_password": "3D9ZTmr985JHEOR",
+    "permission_level": 1,
+    "full_name": "Gregory Kuvalis Jr.",
+    "gender": true,
+    "contact_info": "1-779-507-0219 x9843",
+    "remarks": "Consequatur deserunt sunt corporis blanditiis cumq"
+  },
+  {
+    "account_nickname": "Heidi89",
+    "account_password": "jLhDXuesrpgj1og",
+    "permission_level": 1,
+    "full_name": "Jeannie Murazik",
+    "gender": true,
+    "contact_info": "1-724-924-5668",
+    "remarks": "Est at eum."
+  },
+  {
+    "account_nickname": "Karolann_Ortiz63",
+    "account_password": "svsQgarwDW6EOVm",
+    "permission_level": 1,
+    "full_name": "Duane Heller",
+    "gender": false,
+    "contact_info": "(793) 801-1449 x7132",
+    "remarks": "Inventore sunt expedita omnis."
+  },
+  {
+    "account_nickname": "Rico_Sanford46",
+    "account_password": "vSD0APqzSEipQHW",
+    "permission_level": 1,
+    "full_name": "Ricky Stroman",
+    "gender": true,
+    "contact_info": "764-668-9549 x99484",
+    "remarks": "Architecto aliquid repudiandae iusto dolore offici"
+  },
+  {
+    "account_nickname": "Tony53",
+    "account_password": "XhxgCJdngMXMMxl",
+    "permission_level": 1,
+    "full_name": "Earl Dietrich",
+    "gender": true,
+    "contact_info": "1-393-388-6140 x4375",
+    "remarks": "In distinctio quaerat eligendi et qui."
+  },
+  {
+    "account_nickname": "Burley_Lockman59",
+    "account_password": "NgCLfKieNowoy2R",
+    "permission_level": 1,
+    "full_name": "Billie Howell",
+    "gender": false,
+    "contact_info": "1-892-202-1689 x0532",
+    "remarks": "Quia et dolorem eum et et mollitia non ratione quo"
+  },
+  {
+    "account_nickname": "Andreanne29",
+    "account_password": "AaJb1HtY9EDw5gu",
+    "permission_level": 1,
+    "full_name": "Doyle Parisian",
+    "gender": false,
+    "contact_info": "598-561-7369 x33642",
+    "remarks": "Dolore dolorem nisi itaque quis rerum ducimus qui."
+  },
+  {
+    "account_nickname": "Angelica.Mills",
+    "account_password": "rtCEPAgGsnILvIT",
+    "permission_level": 1,
+    "full_name": "Dianna Lakin",
+    "gender": true,
+    "contact_info": "822.953.6468 x044",
+    "remarks": "Quis saepe odit repellat et nobis ipsum."
+  },
+  {
+    "account_nickname": "Makenna_Wisoky21",
+    "account_password": "v7Ti1Z4P9eHpFm7",
+    "permission_level": 1,
+    "full_name": "Lester Strosin",
+    "gender": true,
+    "contact_info": "332.945.2866 x8401",
+    "remarks": "Ea id nam."
+  },
+  {
+    "account_nickname": "Name24",
+    "account_password": "vN9r9q6FUbq0h3G",
+    "permission_level": 1,
+    "full_name": "Margie Bechtelar",
+    "gender": true,
+    "contact_info": "285.305.5105",
+    "remarks": "Exercitationem ex dolorem eos quo."
+  },
+  {
+    "account_nickname": "Amari68",
+    "account_password": "w7zmZIsLUYitKCv",
+    "permission_level": 1,
+    "full_name": "Genevieve Schulist S",
+    "gender": false,
+    "contact_info": "925.882.7671",
+    "remarks": "Rerum labore harum quia quos explicabo expedita nu"
+  },
+  {
+    "account_nickname": "Federico3",
+    "account_password": "BW0vTh_rcROciLL",
+    "permission_level": 1,
+    "full_name": "Jody Schamberger",
+    "gender": true,
+    "contact_info": "686-672-6486 x20953",
+    "remarks": "Molestias suscipit quaerat adipisci harum delectus"
+  },
+  {
+    "account_nickname": "Gennaro44",
+    "account_password": "Ob75oKs_eyfpcOC",
+    "permission_level": 1,
+    "full_name": "Ismael Glover",
+    "gender": true,
+    "contact_info": "690-319-5501",
+    "remarks": "Modi aut ratione et voluptas harum voluptatem."
+  },
+  {
+    "account_nickname": "Kamryn_Von",
+    "account_password": "hknb0QoXqHKbKnM",
+    "permission_level": 1,
+    "full_name": "Brad Kessler",
+    "gender": false,
+    "contact_info": "(548) 640-5455 x2129",
+    "remarks": "Qui sapiente dolores aut nesciunt."
+  }
+]

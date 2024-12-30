@@ -33,7 +33,7 @@
                 </el-col>
                 <el-col :span="12">
                     <el-form-item label="时间范围">
-                        <el-date-picker v-model="queryForm.sales_time" editable clearable show-now type="datetimerange" range-separator="至" start-placeholder="开始日期" end-placeholder="结束日期"></el-date-picker>
+                        <el-date-picker v-model="queryForm.sales_time" show-now editable clearable type="datetimerange" range-separator="至" start-placeholder="开始日期" end-placeholder="结束日期" format="YYYY/MM/DD HH:mm:ss"></el-date-picker>
                     </el-form-item>
                 </el-col>
                 <el-col :span="6">
@@ -54,15 +54,19 @@
             </el-row>
         </el-form>
         <el-divider style="margin: 10px 0;"></el-divider>
-        <el-table :data="paginatedSalesList" v-if="paginatedSalesList.length > 0">
-            <el-table-column prop="sales_id" label="销售单号"></el-table-column>
-            <el-table-column prop="goods_id" label="商品ID"></el-table-column>
-            <el-table-column prop="goods_name" label="商品名字"></el-table-column>
-            <el-table-column prop="sales_price" label="销售价格"></el-table-column>
-            <el-table-column prop="sales_quantity" label="销售数量"></el-table-column>
-            <el-table-column prop="sales_cost" label="销售费用"></el-table-column>
-            <el-table-column prop="sales_time" label="销售时间"></el-table-column>
-            <el-table-column prop="remarks" label="备注"></el-table-column>
+        <el-table :data="paginatedSalesList" v-if="paginatedSalesList.length > 0" show-summary :summary-method="getSummaries">
+            <el-table-column prop="sales_id" label="销售单号" sortable></el-table-column>
+            <el-table-column prop="goods_id" label="商品ID" sortable></el-table-column>
+            <el-table-column prop="goods_name" label="商品名字" sortable></el-table-column>
+            <el-table-column prop="sales_price" label="销售价格 ￥" sortable></el-table-column>
+            <el-table-column prop="sales_quantity" label="销售数量" sortable></el-table-column>
+            <el-table-column prop="sales_cost" label="销售费用 ￥" sortable></el-table-column>
+            <el-table-column prop="sales_time" label="销售时间" sortable>
+                <template #default="scope">
+                    {{ new Date(scope.row.sales_time).toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }) }}
+                </template>
+            </el-table-column>
+            <el-table-column prop="remarks" label="备注" sortable></el-table-column>
             <el-table-column label="操作">
                 <template #default="scope">
                     <el-container style="width: 4.5rem;">
@@ -91,7 +95,7 @@
 
 <script setup lang="ts">
 import { ref, reactive, computed, onMounted } from 'vue';
-import axios from 'axios';
+import axios, { AxiosError } from 'axios';
 import { ElMessage } from 'element-plus';
 import AddDialog from '@/components/AddDialog.vue';
 import EditDialog from '@/components/EditDialog.vue';
@@ -105,7 +109,7 @@ const queryForm = reactive<SalesQueryForm>({
     goods_name: '',
     sales_price: null,
     sales_quantity: null,
-    sales_time: [new Date(), new Date()],
+    sales_time: null as any,
     remarks: ''
 });
 
@@ -138,6 +142,9 @@ const loading = ref(false);
 
 // 分页后的销售信息列表
 const paginatedSalesList = computed(() => {
+    if (!salesList.value || salesList.value.length === 0) {
+        return [];
+    }
     const start = (currentPage.value - 1) * pageSize.value;
     const end = start + pageSize.value;
     return salesList.value.slice(start, end);
@@ -177,12 +184,33 @@ async function searchSales() {
         total.value = response.data.total;
         currentPage.value = 1;
         ElMessage.success('查询销售信息成功');
-    } catch (error) {
+    } catch (error: any) {
         console.error('查询销售信息失败:', error);
-        ElMessage.error('查询销售信息失败');
+        ElMessage.error('查询销售信息失败' + error.response.data.error);
     } finally {
         loading.value = false;
     }
+}
+
+// 计算汇总信息
+function getSummaries(param: { columns: any; data: any }) {
+    const { columns, data } = param;
+    const summaries = [] as any;
+    columns.forEach((column: any, index: number) => {
+        if (index === 0) {
+            summaries[index] = '总计';
+        } else if (index === 2) {
+            const uniqueGoodsNames = new Set(data.map((item: any) => item.goods_name));
+            summaries[index] = uniqueGoodsNames.size;
+        } else if (index === 4) {
+            summaries[index] = data.reduce((sum: number, item: any) => sum + Number(item.sales_quantity), 0);
+        } else if (index === 5) {
+            summaries[index] = data.reduce((sum: number, item: any) => sum + Number(item.sales_cost), 0).toFixed(2);
+        } else {
+            summaries[index] = '';
+        }
+    });
+    return summaries;
 }
 
 // 处理页码变化
@@ -240,10 +268,10 @@ function openAddDialog() {
                 });
                 addSalesDialog.value.visible = false;
                 searchSales();
-            } catch (error) {
+            } catch (error: any) {
                 console.error('操作失败:', error);
                 ElMessage({
-                    message: '操作失败',
+                    message: '操作失败 ' + error.response.data.error,
                     type: 'error',
                 });
             }
@@ -293,10 +321,10 @@ function openEditDialog(row: Sales) {
                 });
                 editSalesDialog.value.visible = false;
                 searchSales();
-            } catch (error) {
+            } catch (error: any) {
                 console.error('操作失败:', error);
                 ElMessage({
-                    message: '操作失败',
+                    message: '操作失败 ' + error.response.data.error,
                     type: 'error',
                 });
             }
@@ -326,10 +354,10 @@ function openDeleteDialog(row: Sales) {
                 });
                 deleteSalesDialog.value.visible = false;
                 searchSales();
-            } catch (error) {
+            } catch (error: any) {
                 console.error('操作失败:', error);
                 ElMessage({
-                    message: '操作失败',
+                    message: '操作失败 ' + error.response.data.error,
                     type: 'error',
                 });
             }

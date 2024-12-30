@@ -1,0 +1,702 @@
+[
+  {
+    "goods_id": 39,
+    "purchase_price": "954.00",
+    "purchase_quantity": 40,
+    "purchase_time": "2024-11-29T09:59:33.688Z",
+    "remarks": "Quas ut libero ullam laudantium."
+  },
+  {
+    "goods_id": 33,
+    "purchase_price": "435.00",
+    "purchase_quantity": 18,
+    "purchase_time": "2024-09-23T20:45:44.121Z",
+    "remarks": "Est inventore doloremque blanditiis vitae sit iure"
+  },
+  {
+    "goods_id": 3,
+    "purchase_price": "311.00",
+    "purchase_quantity": 44,
+    "purchase_time": "2024-08-08T02:25:07.161Z",
+    "remarks": "Cumque quis nulla ratione."
+  },
+  {
+    "goods_id": 24,
+    "purchase_price": "752.00",
+    "purchase_quantity": 21,
+    "purchase_time": "2024-02-14T04:52:11.380Z",
+    "remarks": "Eaque quam necessitatibus velit aut pariatur facil"
+  },
+  {
+    "goods_id": 42,
+    "purchase_price": "828.00",
+    "purchase_quantity": 53,
+    "purchase_time": "2024-05-21T17:04:08.285Z",
+    "remarks": "Voluptatem porro eius libero officiis sint eos nob"
+  },
+  {
+    "goods_id": 35,
+    "purchase_price": "656.00",
+    "purchase_quantity": 50,
+    "purchase_time": "2024-08-01T00:37:17.719Z",
+    "remarks": "Temporibus voluptatum autem minima quaerat nostrum"
+  },
+  {
+    "goods_id": 32,
+    "purchase_price": "596.00",
+    "purchase_quantity": 50,
+    "purchase_time": "2024-08-24T13:57:59.216Z",
+    "remarks": "Aut nulla fugiat porro."
+  },
+  {
+    "goods_id": 37,
+    "purchase_price": "69.00",
+    "purchase_quantity": 32,
+    "purchase_time": "2024-07-21T06:17:54.551Z",
+    "remarks": "Velit voluptas sed fugiat."
+  },
+  {
+    "goods_id": 21,
+    "purchase_price": "438.00",
+    "purchase_quantity": 27,
+    "purchase_time": "2024-04-03T10:34:28.308Z",
+    "remarks": "Est deserunt commodi laboriosam fugiat."
+  },
+  {
+    "goods_id": 34,
+    "purchase_price": "631.00",
+    "purchase_quantity": 98,
+    "purchase_time": "2024-09-27T15:13:36.938Z",
+    "remarks": "Maiores aut at voluptatum in placeat aut sint sequ"
+  },
+  {
+    "goods_id": 44,
+    "purchase_price": "133.00",
+    "purchase_quantity": 82,
+    "purchase_time": "2024-05-10T15:49:10.737Z",
+    "remarks": "Sunt et saepe illum aut id harum dolores explicabo"
+  },
+  {
+    "goods_id": 20,
+    "purchase_price": "571.00",
+    "purchase_quantity": 63,
+    "purchase_time": "2024-07-24T05:56:53.893Z",
+    "remarks": "Sapiente sint fugit et."
+  },
+  {
+    "goods_id": 15,
+    "purchase_price": "903.00",
+    "purchase_quantity": 66,
+    "purchase_time": "2024-10-07T09:51:33.326Z",
+    "remarks": "Atque similique commodi commodi."
+  },
+  {
+    "goods_id": 32,
+    "purchase_price": "391.00",
+    "purchase_quantity": 72,
+    "purchase_time": "2024-07-08T18:19:41.633Z",
+    "remarks": "Molestiae sint nisi enim magni incidunt tempore."
+  },
+  {
+    "goods_id": 46,
+    "purchase_price": "342.00",
+    "purchase_quantity": 20,
+    "purchase_time": "2024-10-20T02:27:03.258Z",
+    "remarks": "Hic eveniet et non."
+  },
+  {
+    "goods_id": 27,
+    "purchase_price": "918.00",
+    "purchase_quantity": 43,
+    "purchase_time": "2024-11-09T03:34:48.069Z",
+    "remarks": "Et quibusdam id eum molestias culpa quam ut reicie"
+  },
+  {
+    "goods_id": 5,
+    "purchase_price": "221.00",
+    "purchase_quantity": 49,
+    "purchase_time": "2024-08-01T15:57:04.023Z",
+    "remarks": "Aliquid temporibus magnam."
+  },
+  {
+    "goods_id": 41,
+    "purchase_price": "873.00",
+    "purchase_quantity": 36,
+    "purchase_time": "2024-11-13T03:08:07.069Z",
+    "remarks": "Iusto veniam tenetur quidem fuga id quia debitis u"
+  },
+  {
+    "goods_id": 43,
+    "purchase_price": "78.00",
+    "purchase_quantity": 1,
+    "purchase_time": "2024-09-02T19:08:04.102Z",
+    "remarks": "Hic omnis deserunt qui natus vel."
+  },
+  {
+    "goods_id": 43,
+    "purchase_price": "492.00",
+    "purchase_quantity": 77,
+    "purchase_time": "2024-12-23T15:29:31.820Z",
+    "remarks": "Fuga est ut."
+  },
+  {
+    "goods_id": 8,
+    "purchase_price": "636.00",
+    "purchase_quantity": 67,
+    "purchase_time": "2024-03-17T18:40:01.853Z",
+    "remarks": "Quam ipsam qui cumque."
+  },
+  {
+    "goods_id": 1,
+    "purchase_price": "410.00",
+    "purchase_quantity": 44,
+    "purchase_time": "2024-10-03T16:36:58.378Z",
+    "remarks": "Consectetur voluptas quia."
+  },
+  {
+    "goods_id": 50,
+    "purchase_price": "559.00",
+    "purchase_quantity": 52,
+    "purchase_time": "2024-11-08T16:04:09.495Z",
+    "remarks": "Impedit eum dolor."
+  },
+  {
+    "goods_id": 49,
+    "purchase_price": "767.00",
+    "purchase_quantity": 62,
+    "purchase_time": "2024-09-24T16:28:11.437Z",
+    "remarks": "Commodi animi iste nemo quaerat explicabo fugit fu"
+  },
+  {
+    "goods_id": 42,
+    "purchase_price": "142.00",
+    "purchase_quantity": 47,
+    "purchase_time": "2024-11-11T17:27:03.760Z",
+    "remarks": "Laborum sint et delectus minus rem sint magnam."
+  },
+  {
+    "goods_id": 2,
+    "purchase_price": "104.00",
+    "purchase_quantity": 92,
+    "purchase_time": "2024-02-10T16:29:18.780Z",
+    "remarks": "Occaecati a libero esse nostrum."
+  },
+  {
+    "goods_id": 28,
+    "purchase_price": "563.00",
+    "purchase_quantity": 47,
+    "purchase_time": "2024-02-14T14:07:16.527Z",
+    "remarks": "In qui voluptatem enim impedit dolor animi accusan"
+  },
+  {
+    "goods_id": 42,
+    "purchase_price": "944.00",
+    "purchase_quantity": 33,
+    "purchase_time": "2024-03-18T20:17:27.063Z",
+    "remarks": "Modi eum eos."
+  },
+  {
+    "goods_id": 17,
+    "purchase_price": "762.00",
+    "purchase_quantity": 98,
+    "purchase_time": "2024-02-04T23:06:30.950Z",
+    "remarks": "Eligendi vel rerum sapiente quod pariatur tenetur."
+  },
+  {
+    "goods_id": 31,
+    "purchase_price": "61.00",
+    "purchase_quantity": 49,
+    "purchase_time": "2024-11-21T09:18:26.934Z",
+    "remarks": "Vel error sit sed omnis assumenda quos aliquam acc"
+  },
+  {
+    "goods_id": 47,
+    "purchase_price": "512.00",
+    "purchase_quantity": 35,
+    "purchase_time": "2024-03-14T03:11:23.707Z",
+    "remarks": "Numquam veniam dolor odit minus consectetur invent"
+  },
+  {
+    "goods_id": 17,
+    "purchase_price": "541.00",
+    "purchase_quantity": 24,
+    "purchase_time": "2024-03-31T20:09:47.025Z",
+    "remarks": "Est illo natus nihil ea deserunt rerum corrupti co"
+  },
+  {
+    "goods_id": 36,
+    "purchase_price": "897.00",
+    "purchase_quantity": 27,
+    "purchase_time": "2024-10-05T15:07:53.884Z",
+    "remarks": "Odio vel iusto aut."
+  },
+  {
+    "goods_id": 27,
+    "purchase_price": "450.00",
+    "purchase_quantity": 40,
+    "purchase_time": "2024-09-01T16:13:42.655Z",
+    "remarks": "Eum dolor qui eos."
+  },
+  {
+    "goods_id": 33,
+    "purchase_price": "852.00",
+    "purchase_quantity": 25,
+    "purchase_time": "2024-09-02T08:42:31.352Z",
+    "remarks": "Quidem amet voluptate nulla totam doloribus aut ni"
+  },
+  {
+    "goods_id": 36,
+    "purchase_price": "493.00",
+    "purchase_quantity": 15,
+    "purchase_time": "2024-11-29T07:38:22.988Z",
+    "remarks": "Recusandae mollitia qui voluptatem enim in maiores"
+  },
+  {
+    "goods_id": 4,
+    "purchase_price": "266.00",
+    "purchase_quantity": 14,
+    "purchase_time": "2024-02-12T01:21:02.998Z",
+    "remarks": "Debitis est et itaque esse soluta dolore est."
+  },
+  {
+    "goods_id": 22,
+    "purchase_price": "434.00",
+    "purchase_quantity": 5,
+    "purchase_time": "2024-03-01T13:49:12.539Z",
+    "remarks": "Quia dolores et porro voluptas expedita."
+  },
+  {
+    "goods_id": 2,
+    "purchase_price": "574.00",
+    "purchase_quantity": 15,
+    "purchase_time": "2024-03-16T18:45:32.833Z",
+    "remarks": "Omnis qui aut impedit voluptatibus explicabo ratio"
+  },
+  {
+    "goods_id": 48,
+    "purchase_price": "78.00",
+    "purchase_quantity": 3,
+    "purchase_time": "2024-03-08T13:01:16.196Z",
+    "remarks": "Et facilis hic rem fugit qui explicabo."
+  },
+  {
+    "goods_id": 36,
+    "purchase_price": "615.00",
+    "purchase_quantity": 75,
+    "purchase_time": "2024-08-19T13:49:17.978Z",
+    "remarks": "Odit totam recusandae non cumque possimus accusamu"
+  },
+  {
+    "goods_id": 21,
+    "purchase_price": "483.00",
+    "purchase_quantity": 4,
+    "purchase_time": "2024-06-18T16:28:41.790Z",
+    "remarks": "Doloribus delectus rem deleniti et architecto."
+  },
+  {
+    "goods_id": 36,
+    "purchase_price": "857.00",
+    "purchase_quantity": 39,
+    "purchase_time": "2024-09-09T20:52:19.758Z",
+    "remarks": "Dolores maiores numquam voluptas qui provident vol"
+  },
+  {
+    "goods_id": 3,
+    "purchase_price": "496.00",
+    "purchase_quantity": 99,
+    "purchase_time": "2024-04-26T15:05:47.385Z",
+    "remarks": "Eaque eius eum."
+  },
+  {
+    "goods_id": 21,
+    "purchase_price": "946.00",
+    "purchase_quantity": 77,
+    "purchase_time": "2024-10-18T05:17:30.495Z",
+    "remarks": "Aut assumenda beatae incidunt."
+  },
+  {
+    "goods_id": 5,
+    "purchase_price": "166.00",
+    "purchase_quantity": 91,
+    "purchase_time": "2024-11-13T04:04:10.939Z",
+    "remarks": "Ut velit et."
+  },
+  {
+    "goods_id": 23,
+    "purchase_price": "644.00",
+    "purchase_quantity": 45,
+    "purchase_time": "2024-07-19T10:32:13.524Z",
+    "remarks": "Aut possimus velit sed est."
+  },
+  {
+    "goods_id": 5,
+    "purchase_price": "248.00",
+    "purchase_quantity": 28,
+    "purchase_time": "2024-10-07T10:39:21.493Z",
+    "remarks": "Cum repudiandae magnam assumenda."
+  },
+  {
+    "goods_id": 41,
+    "purchase_price": "366.00",
+    "purchase_quantity": 61,
+    "purchase_time": "2024-05-20T06:53:58.853Z",
+    "remarks": "Ea impedit asperiores id explicabo."
+  },
+  {
+    "goods_id": 35,
+    "purchase_price": "912.00",
+    "purchase_quantity": 70,
+    "purchase_time": "2024-09-23T11:16:23.832Z",
+    "remarks": "Illum debitis odio quia."
+  },
+  {
+    "goods_id": 4,
+    "purchase_price": "37.00",
+    "purchase_quantity": 80,
+    "purchase_time": "2024-02-13T10:17:09.873Z",
+    "remarks": "Est nisi repellat laborum voluptatem."
+  },
+  {
+    "goods_id": 40,
+    "purchase_price": "600.00",
+    "purchase_quantity": 41,
+    "purchase_time": "2024-05-27T09:25:15.634Z",
+    "remarks": "Eveniet consequuntur rerum."
+  },
+  {
+    "goods_id": 17,
+    "purchase_price": "805.00",
+    "purchase_quantity": 70,
+    "purchase_time": "2024-09-29T16:03:09.804Z",
+    "remarks": "Deserunt quo explicabo."
+  },
+  {
+    "goods_id": 2,
+    "purchase_price": "787.00",
+    "purchase_quantity": 31,
+    "purchase_time": "2024-10-21T07:48:18.252Z",
+    "remarks": "Ut vero recusandae voluptas."
+  },
+  {
+    "goods_id": 44,
+    "purchase_price": "391.00",
+    "purchase_quantity": 6,
+    "purchase_time": "2024-04-17T04:45:11.697Z",
+    "remarks": "Et expedita quaerat amet."
+  },
+  {
+    "goods_id": 17,
+    "purchase_price": "592.00",
+    "purchase_quantity": 70,
+    "purchase_time": "2024-12-26T04:12:32.865Z",
+    "remarks": "Maxime fugit atque corrupti eius."
+  },
+  {
+    "goods_id": 32,
+    "purchase_price": "913.00",
+    "purchase_quantity": 41,
+    "purchase_time": "2024-02-09T09:42:24.578Z",
+    "remarks": "Sit est consequuntur repellendus maxime et in aute"
+  },
+  {
+    "goods_id": 44,
+    "purchase_price": "536.00",
+    "purchase_quantity": 78,
+    "purchase_time": "2024-02-04T16:14:30.901Z",
+    "remarks": "Et aut et consequuntur."
+  },
+  {
+    "goods_id": 46,
+    "purchase_price": "848.00",
+    "purchase_quantity": 88,
+    "purchase_time": "2024-01-12T11:02:00.660Z",
+    "remarks": "Maiores optio similique voluptatem velit consequat"
+  },
+  {
+    "goods_id": 35,
+    "purchase_price": "447.00",
+    "purchase_quantity": 13,
+    "purchase_time": "2024-08-08T23:20:55.483Z",
+    "remarks": "Voluptatem dignissimos tempora quos consectetur es"
+  },
+  {
+    "goods_id": 15,
+    "purchase_price": "206.00",
+    "purchase_quantity": 73,
+    "purchase_time": "2024-05-26T02:04:23.756Z",
+    "remarks": "Quas repudiandae tempora reprehenderit molestias c"
+  },
+  {
+    "goods_id": 31,
+    "purchase_price": "348.00",
+    "purchase_quantity": 83,
+    "purchase_time": "2024-11-06T12:18:17.196Z",
+    "remarks": "Cupiditate ut nihil aperiam."
+  },
+  {
+    "goods_id": 15,
+    "purchase_price": "409.00",
+    "purchase_quantity": 41,
+    "purchase_time": "2024-01-02T11:52:26.675Z",
+    "remarks": "Non et dolore laudantium et minus quasi."
+  },
+  {
+    "goods_id": 15,
+    "purchase_price": "673.00",
+    "purchase_quantity": 30,
+    "purchase_time": "2024-11-04T06:32:32.828Z",
+    "remarks": "Quam sed eos delectus rerum eos sint velit vel per"
+  },
+  {
+    "goods_id": 8,
+    "purchase_price": "831.00",
+    "purchase_quantity": 19,
+    "purchase_time": "2024-04-02T03:17:34.954Z",
+    "remarks": "Incidunt id aliquid vel et autem."
+  },
+  {
+    "goods_id": 14,
+    "purchase_price": "965.00",
+    "purchase_quantity": 41,
+    "purchase_time": "2024-04-02T21:45:19.799Z",
+    "remarks": "Suscipit rerum quia eum."
+  },
+  {
+    "goods_id": 38,
+    "purchase_price": "326.00",
+    "purchase_quantity": 13,
+    "purchase_time": "2024-05-12T00:13:21.598Z",
+    "remarks": "Odio eligendi debitis praesentium soluta delectus "
+  },
+  {
+    "goods_id": 45,
+    "purchase_price": "87.00",
+    "purchase_quantity": 20,
+    "purchase_time": "2024-01-19T10:53:28.140Z",
+    "remarks": "Provident quas et quam qui laborum repellendus fug"
+  },
+  {
+    "goods_id": 38,
+    "purchase_price": "18.00",
+    "purchase_quantity": 92,
+    "purchase_time": "2024-11-17T10:40:39.248Z",
+    "remarks": "Autem porro ut qui omnis."
+  },
+  {
+    "goods_id": 16,
+    "purchase_price": "17.00",
+    "purchase_quantity": 67,
+    "purchase_time": "2024-09-27T14:04:10.999Z",
+    "remarks": "Sint architecto aut beatae repellendus id."
+  },
+  {
+    "goods_id": 50,
+    "purchase_price": "21.00",
+    "purchase_quantity": 60,
+    "purchase_time": "2024-12-07T04:40:13.038Z",
+    "remarks": "Itaque eius animi."
+  },
+  {
+    "goods_id": 20,
+    "purchase_price": "271.00",
+    "purchase_quantity": 42,
+    "purchase_time": "2024-12-20T17:15:57.995Z",
+    "remarks": "Non amet dolor quia praesentium ad ut impedit plac"
+  },
+  {
+    "goods_id": 49,
+    "purchase_price": "138.00",
+    "purchase_quantity": 58,
+    "purchase_time": "2024-09-11T14:51:11.748Z",
+    "remarks": "Doloremque aliquid iure eos qui enim sit."
+  },
+  {
+    "goods_id": 39,
+    "purchase_price": "117.00",
+    "purchase_quantity": 59,
+    "purchase_time": "2024-07-15T22:46:32.957Z",
+    "remarks": "Autem sequi eaque."
+  },
+  {
+    "goods_id": 19,
+    "purchase_price": "233.00",
+    "purchase_quantity": 46,
+    "purchase_time": "2024-03-09T20:01:30.966Z",
+    "remarks": "Delectus occaecati qui ab omnis qui porro."
+  },
+  {
+    "goods_id": 43,
+    "purchase_price": "368.00",
+    "purchase_quantity": 50,
+    "purchase_time": "2024-10-14T12:52:48.260Z",
+    "remarks": "Ex dolores vero accusantium aliquid tempore."
+  },
+  {
+    "goods_id": 7,
+    "purchase_price": "559.00",
+    "purchase_quantity": 39,
+    "purchase_time": "2024-06-18T23:17:59.321Z",
+    "remarks": "Maxime corrupti illum voluptas perferendis occaeca"
+  },
+  {
+    "goods_id": 4,
+    "purchase_price": "445.00",
+    "purchase_quantity": 52,
+    "purchase_time": "2024-11-18T02:10:07.677Z",
+    "remarks": "Qui similique nulla iusto ut nihil."
+  },
+  {
+    "goods_id": 10,
+    "purchase_price": "217.00",
+    "purchase_quantity": 56,
+    "purchase_time": "2024-04-25T09:06:30.190Z",
+    "remarks": "Et alias expedita quae doloribus."
+  },
+  {
+    "goods_id": 2,
+    "purchase_price": "346.00",
+    "purchase_quantity": 71,
+    "purchase_time": "2024-02-23T19:03:00.031Z",
+    "remarks": "Rerum exercitationem consequatur voluptate."
+  },
+  {
+    "goods_id": 31,
+    "purchase_price": "660.00",
+    "purchase_quantity": 11,
+    "purchase_time": "2024-04-05T21:27:13.299Z",
+    "remarks": "Aut dignissimos possimus explicabo iure exercitati"
+  },
+  {
+    "goods_id": 9,
+    "purchase_price": "979.00",
+    "purchase_quantity": 94,
+    "purchase_time": "2024-01-21T11:27:18.126Z",
+    "remarks": "Inventore ut molestias dolorem veritatis."
+  },
+  {
+    "goods_id": 29,
+    "purchase_price": "563.00",
+    "purchase_quantity": 68,
+    "purchase_time": "2024-01-27T22:21:24.653Z",
+    "remarks": "Accusantium sapiente sapiente."
+  },
+  {
+    "goods_id": 17,
+    "purchase_price": "745.00",
+    "purchase_quantity": 16,
+    "purchase_time": "2024-08-31T12:16:13.430Z",
+    "remarks": "Hic ea velit."
+  },
+  {
+    "goods_id": 19,
+    "purchase_price": "222.00",
+    "purchase_quantity": 70,
+    "purchase_time": "2024-08-13T19:27:30.226Z",
+    "remarks": "Ullam incidunt cupiditate cumque cum et."
+  },
+  {
+    "goods_id": 22,
+    "purchase_price": "704.00",
+    "purchase_quantity": 23,
+    "purchase_time": "2024-02-15T11:53:23.333Z",
+    "remarks": "Et ut quas perferendis."
+  },
+  {
+    "goods_id": 15,
+    "purchase_price": "641.00",
+    "purchase_quantity": 57,
+    "purchase_time": "2024-01-28T13:17:12.075Z",
+    "remarks": "Occaecati quis a esse sunt aspernatur tempore assu"
+  },
+  {
+    "goods_id": 45,
+    "purchase_price": "619.00",
+    "purchase_quantity": 28,
+    "purchase_time": "2024-01-21T01:08:18.011Z",
+    "remarks": "Magni autem suscipit sint fugit fuga rerum quis."
+  },
+  {
+    "goods_id": 33,
+    "purchase_price": "588.00",
+    "purchase_quantity": 23,
+    "purchase_time": "2024-04-25T02:58:22.950Z",
+    "remarks": "Nulla autem animi sapiente repellendus voluptas to"
+  },
+  {
+    "goods_id": 44,
+    "purchase_price": "813.00",
+    "purchase_quantity": 33,
+    "purchase_time": "2024-12-21T18:37:08.203Z",
+    "remarks": "Saepe nemo soluta aliquid nostrum."
+  },
+  {
+    "goods_id": 41,
+    "purchase_price": "541.00",
+    "purchase_quantity": 31,
+    "purchase_time": "2024-10-07T13:07:41.484Z",
+    "remarks": "Praesentium et magni vitae laborum ab."
+  },
+  {
+    "goods_id": 13,
+    "purchase_price": "570.00",
+    "purchase_quantity": 75,
+    "purchase_time": "2024-01-09T04:39:39.931Z",
+    "remarks": "Rem nostrum minima ea unde nam mollitia minus dolo"
+  },
+  {
+    "goods_id": 46,
+    "purchase_price": "182.00",
+    "purchase_quantity": 60,
+    "purchase_time": "2024-07-01T03:50:36.330Z",
+    "remarks": "Libero voluptas rerum enim illum enim."
+  },
+  {
+    "goods_id": 47,
+    "purchase_price": "673.00",
+    "purchase_quantity": 82,
+    "purchase_time": "2024-12-22T06:57:41.957Z",
+    "remarks": "Et neque totam beatae ducimus voluptatibus."
+  },
+  {
+    "goods_id": 14,
+    "purchase_price": "427.00",
+    "purchase_quantity": 12,
+    "purchase_time": "2024-05-19T23:13:50.973Z",
+    "remarks": "Quam quos quo ut rerum cupiditate earum."
+  },
+  {
+    "goods_id": 14,
+    "purchase_price": "180.00",
+    "purchase_quantity": 30,
+    "purchase_time": "2024-04-01T19:59:34.040Z",
+    "remarks": "Quam explicabo eum consequatur veritatis."
+  },
+  {
+    "goods_id": 44,
+    "purchase_price": "279.00",
+    "purchase_quantity": 11,
+    "purchase_time": "2024-01-30T06:02:41.392Z",
+    "remarks": "Consequatur explicabo consequuntur quisquam ab eum"
+  },
+  {
+    "goods_id": 38,
+    "purchase_price": "8.00",
+    "purchase_quantity": 9,
+    "purchase_time": "2024-06-20T02:51:07.776Z",
+    "remarks": "Nisi est dicta voluptas sunt mollitia rerum."
+  },
+  {
+    "goods_id": 40,
+    "purchase_price": "862.00",
+    "purchase_quantity": 1,
+    "purchase_time": "2024-03-29T15:40:14.516Z",
+    "remarks": "Labore dolor animi magnam atque inventore voluptat"
+  },
+  {
+    "goods_id": 28,
+    "purchase_price": "882.00",
+    "purchase_quantity": 55,
+    "purchase_time": "2024-01-21T13:30:20.646Z",
+    "remarks": "Cumque asperiores nihil labore impedit nihil sed d"
+  }
+]

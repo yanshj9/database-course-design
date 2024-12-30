@@ -56,13 +56,11 @@ const loginFormRef = ref();
 
 // 登录函数
 async function login() {
-    userStore.login(); // test
-
     try {
         loading.value = true;
         await loginFormRef.value.validate();
-        await axios.post('/api/login', form);
-        userStore.login();
+        const res = await axios.post('/api/login', form);
+        userStore.login(form,res.data.token);
         ElMessage.success('登录成功');
     } catch (error) {
         ElMessage.error('登录失败');

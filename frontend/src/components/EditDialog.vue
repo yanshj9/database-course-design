@@ -80,7 +80,7 @@ function getComponentType(item: FormItem) {
             }
         };
     }
-    if (item.prop.includes('quantity')) {
+    if (item.prop.includes('quantity') || item.prop.includes('id') || item.prop.includes('threshold') ) {
         return {
             component: ElInputNumber,
             props: {

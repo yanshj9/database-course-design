@@ -31,9 +31,9 @@
                 <el-input v-model="accountForm.full_name" placeholder="请输入姓名"></el-input>
             </el-form-item>
             <el-form-item label="性别">
-                <el-radio-group v-model="accountForm.gender  as any">
-                    <el-radio-button label="男" value="true"></el-radio-button>
-                    <el-radio-button label="女" value="false"></el-radio-button>
+                <el-radio-group v-model="accountForm.gender as any">
+                    <el-radio-button label="男" :value="true"></el-radio-button>
+                    <el-radio-button label="女" :value="false"></el-radio-button>
                 </el-radio-group>
             </el-form-item>
             <el-form-item label="联系方式" prop="contact_info">
@@ -46,6 +46,7 @@
                 <el-button type="primary" @click="updateAccountInfo" :loading="loading">更新信息</el-button>
             </el-form-item>
         </el-form>
+        <el-divider style="margin: 10px 0;"></el-divider>
     </div>
 </template>
 
@@ -54,13 +55,14 @@ import { UserFilled } from '@element-plus/icons-vue';
 import { ref, reactive, onMounted } from 'vue';
 import axios from 'axios';
 import { ElMessage } from 'element-plus';
+import { useRouter } from 'vue-router';
 import type { EmployeeQueryForm } from '@/types/interface';
 
 const accountForm = reactive<EmployeeQueryForm>({
     account_id: null as any,
     account_nickname: '',
     account_password: '',
-    permission_level: null ,
+    permission_level: null,
     full_name: '',
     gender: null,
     contact_info: '',
@@ -88,12 +90,20 @@ const rules = reactive({
 
 const loading = ref(false);
 const accountFormRef = ref();
+const router = useRouter();
 
 // 获取账号信息
 async function fetchAccountInfo() {
     try {
-        const response = await axios.get('/api/account');
+        const token = localStorage.getItem('token');
+        const response = await axios.get('/api/account', {
+            headers: {
+                Authorization: `Bearer ${token}`
+            }
+        });
         Object.assign(accountForm, response.data);
+        accountForm.account_nickname = localStorage.getItem('username')!;
+        accountForm.account_password = localStorage.getItem('password')!;
     } catch (error) {
         console.error('获取账号信息失败:', error);
     }
@@ -104,12 +114,19 @@ async function updateAccountInfo() {
     try {
         loading.value = true;
         await accountFormRef.value.validate();
-        await axios.put('/api/account', accountForm);
+        const token = localStorage.getItem('token');
+        await axios.put('/api/account', accountForm, {
+            headers: {
+                Authorization: `Bearer ${token}`
+            }
+        });
+        localStorage.setItem('username', accountForm.account_nickname);
+        localStorage.setItem('password', accountForm.account_password);
         fetchAccountInfo();
         ElMessage.success('更新成功');
-    } catch (error) {
+    } catch (error: any) {
         console.error('更新账号信息失败:', error);
-        ElMessage.error('更新失败');
+        ElMessage.error('更新失败 ' + error.response.data.error);
     } finally {
         loading.value = false;
     }

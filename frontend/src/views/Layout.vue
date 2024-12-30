@@ -8,7 +8,7 @@
                 </div>
                 <div class="header-right">
                     <el-dropdown trigger="hover">
-                        <span class="user-greeting"><el-icon><User/></el-icon>{{ form.username }}，您好</span>
+                        <span class="user-greeting"><el-icon><User/></el-icon>{{ username }}，您好</span>
                         <template #dropdown>
                             <el-dropdown-menu>
                                 <el-dropdown-item @click="userStore.logout">
@@ -53,7 +53,7 @@
                                 <span>库存管理</span>
                             </div>
                         </el-menu-item>
-                        <el-menu-item index="employee">
+                        <el-menu-item index="employee" v-if="userStore.isSuperAdmin">
                             <el-icon><UserFilled/></el-icon>
                             <span>员工信息管理</span>
                         </el-menu-item>
@@ -78,7 +78,6 @@
 
 <script setup lang="ts">
 import { Box, CircleCloseFilled, Document, Goods, House, Money, User, UserFilled } from '@element-plus/icons-vue';
-import form from '@/views/Login.vue'
 import { useUserStore } from '@/stores/user';
 import { useStockCountStore } from '@/stores/stockCount';
 
@@ -86,6 +85,7 @@ const activeIndex = ref("home")
 const router = useRouter()
 const userStore = useUserStore()
 const stockCountStore = useStockCountStore()
+const username = localStorage.getItem('username')
 
 // 监听路由变化
 watch(
@@ -100,6 +100,7 @@ function handleSelect(index: string){
     activeIndex.value = index
     router.push({name: index})
 }
+
 </script>
 
 <style scoped>

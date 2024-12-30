@@ -1,0 +1,352 @@
+[
+  {
+    "goods_id": 1,
+    "stock_quantity": 409,
+    "warning_threshold": 67,
+    "stock_status": "充足",
+    "remarks": "Similique repellat quam saepe excepturi."
+  },
+  {
+    "goods_id": 2,
+    "stock_quantity": 705,
+    "warning_threshold": 62,
+    "stock_status": "充足",
+    "remarks": "Maxime facilis et voluptates deserunt saepe omnis "
+  },
+  {
+    "goods_id": 3,
+    "stock_quantity": 750,
+    "warning_threshold": 59,
+    "stock_status": "充足",
+    "remarks": "Et recusandae aspernatur velit."
+  },
+  {
+    "goods_id": 4,
+    "stock_quantity": 391,
+    "warning_threshold": 62,
+    "stock_status": "充足",
+    "remarks": "Minus sunt facilis illum ut est."
+  },
+  {
+    "goods_id": 5,
+    "stock_quantity": 560,
+    "warning_threshold": 86,
+    "stock_status": "充足",
+    "remarks": "Neque ut quas ut voluptatem ea quod eos."
+  },
+  {
+    "goods_id": 6,
+    "stock_quantity": 975,
+    "warning_threshold": 60,
+    "stock_status": "充足",
+    "remarks": "Et necessitatibus praesentium minima sed a aliquid"
+  },
+  {
+    "goods_id": 7,
+    "stock_quantity": 47,
+    "warning_threshold": 53,
+    "stock_status": "紧张",
+    "remarks": "Quia eum officia ad animi vitae fugit voluptatem s"
+  },
+  {
+    "goods_id": 8,
+    "stock_quantity": 455,
+    "warning_threshold": 87,
+    "stock_status": "充足",
+    "remarks": "Et ducimus veritatis molestias non tempore qui sol"
+  },
+  {
+    "goods_id": 9,
+    "stock_quantity": 378,
+    "warning_threshold": 87,
+    "stock_status": "充足",
+    "remarks": "Molestiae et autem."
+  },
+  {
+    "goods_id": 10,
+    "stock_quantity": 360,
+    "warning_threshold": 28,
+    "stock_status": "充足",
+    "remarks": "Est necessitatibus voluptatibus necessitatibus qui"
+  },
+  {
+    "goods_id": 11,
+    "stock_quantity": 547,
+    "warning_threshold": 97,
+    "stock_status": "充足",
+    "remarks": "Nulla reprehenderit et vitae omnis aperiam."
+  },
+  {
+    "goods_id": 12,
+    "stock_quantity": 714,
+    "warning_threshold": 96,
+    "stock_status": "充足",
+    "remarks": "Autem omnis est et quia modi quasi possimus."
+  },
+  {
+    "goods_id": 13,
+    "stock_quantity": 849,
+    "warning_threshold": 38,
+    "stock_status": "充足",
+    "remarks": "Rerum aut tempore veritatis deleniti culpa eligend"
+  },
+  {
+    "goods_id": 14,
+    "stock_quantity": 237,
+    "warning_threshold": 57,
+    "stock_status": "充足",
+    "remarks": "Non cupiditate sit."
+  },
+  {
+    "goods_id": 15,
+    "stock_quantity": 787,
+    "warning_threshold": 75,
+    "stock_status": "充足",
+    "remarks": "Tempora officiis ut."
+  },
+  {
+    "goods_id": 16,
+    "stock_quantity": 963,
+    "warning_threshold": 42,
+    "stock_status": "充足",
+    "remarks": "Fuga tenetur rerum nobis voluptatem qui."
+  },
+  {
+    "goods_id": 17,
+    "stock_quantity": 252,
+    "warning_threshold": 90,
+    "stock_status": "充足",
+    "remarks": "Doloremque ut quaerat quia."
+  },
+  {
+    "goods_id": 18,
+    "stock_quantity": 271,
+    "warning_threshold": 25,
+    "stock_status": "充足",
+    "remarks": "Non sit possimus qui excepturi aut qui tenetur."
+  },
+  {
+    "goods_id": 19,
+    "stock_quantity": 255,
+    "warning_threshold": 15,
+    "stock_status": "充足",
+    "remarks": "Ut non incidunt eaque nam itaque dolore ut maxime."
+  },
+  {
+    "goods_id": 20,
+    "stock_quantity": 831,
+    "warning_threshold": 92,
+    "stock_status": "充足",
+    "remarks": "Laboriosam aut assumenda nihil illo ut ut eligendi"
+  },
+  {
+    "goods_id": 21,
+    "stock_quantity": 138,
+    "warning_threshold": 50,
+    "stock_status": "充足",
+    "remarks": "Minus saepe cupiditate exercitationem vel qui quis"
+  },
+  {
+    "goods_id": 22,
+    "stock_quantity": 279,
+    "warning_threshold": 72,
+    "stock_status": "充足",
+    "remarks": "Modi sunt quia voluptatum non illo est consectetur"
+  },
+  {
+    "goods_id": 23,
+    "stock_quantity": 640,
+    "warning_threshold": 22,
+    "stock_status": "充足",
+    "remarks": "Molestias laborum qui aspernatur."
+  },
+  {
+    "goods_id": 24,
+    "stock_quantity": 353,
+    "warning_threshold": 46,
+    "stock_status": "充足",
+    "remarks": "Esse et iusto nulla voluptatum doloremque."
+  },
+  {
+    "goods_id": 25,
+    "stock_quantity": 455,
+    "warning_threshold": 63,
+    "stock_status": "充足",
+    "remarks": "Illo officiis labore deserunt animi."
+  },
+  {
+    "goods_id": 26,
+    "stock_quantity": 71,
+    "warning_threshold": 32,
+    "stock_status": "充足",
+    "remarks": "Inventore iure qui quia molestiae odio."
+  },
+  {
+    "goods_id": 27,
+    "stock_quantity": 285,
+    "warning_threshold": 87,
+    "stock_status": "充足",
+    "remarks": "Temporibus autem enim esse rerum maxime optio."
+  },
+  {
+    "goods_id": 28,
+    "stock_quantity": 510,
+    "warning_threshold": 18,
+    "stock_status": "充足",
+    "remarks": "Quo a dolorum consequatur et sint sit."
+  },
+  {
+    "goods_id": 29,
+    "stock_quantity": 818,
+    "warning_threshold": 89,
+    "stock_status": "充足",
+    "remarks": "Sint similique beatae facilis eligendi incidunt in"
+  },
+  {
+    "goods_id": 30,
+    "stock_quantity": 46,
+    "warning_threshold": 45,
+    "stock_status": "充足",
+    "remarks": "Nam fugit rem magni asperiores."
+  },
+  {
+    "goods_id": 31,
+    "stock_quantity": 432,
+    "warning_threshold": 15,
+    "stock_status": "充足",
+    "remarks": "Accusantium accusantium porro fugit voluptatem nis"
+  },
+  {
+    "goods_id": 32,
+    "stock_quantity": 723,
+    "warning_threshold": 18,
+    "stock_status": "充足",
+    "remarks": "Ex dignissimos voluptates libero accusamus sunt do"
+  },
+  {
+    "goods_id": 33,
+    "stock_quantity": 192,
+    "warning_threshold": 24,
+    "stock_status": "充足",
+    "remarks": "Molestiae veniam autem."
+  },
+  {
+    "goods_id": 34,
+    "stock_quantity": 337,
+    "warning_threshold": 61,
+    "stock_status": "充足",
+    "remarks": "Et ad qui."
+  },
+  {
+    "goods_id": 35,
+    "stock_quantity": 419,
+    "warning_threshold": 92,
+    "stock_status": "充足",
+    "remarks": "A iure quae iste."
+  },
+  {
+    "goods_id": 36,
+    "stock_quantity": 410,
+    "warning_threshold": 18,
+    "stock_status": "充足",
+    "remarks": "Ea ex omnis id occaecati aliquid et quis laboriosa"
+  },
+  {
+    "goods_id": 37,
+    "stock_quantity": 119,
+    "warning_threshold": 31,
+    "stock_status": "充足",
+    "remarks": "Quisquam sit est et hic non."
+  },
+  {
+    "goods_id": 38,
+    "stock_quantity": 254,
+    "warning_threshold": 24,
+    "stock_status": "充足",
+    "remarks": "Sit maiores laudantium minima possimus est volupta"
+  },
+  {
+    "goods_id": 39,
+    "stock_quantity": 873,
+    "warning_threshold": 65,
+    "stock_status": "充足",
+    "remarks": "Alias aliquam at totam corrupti voluptas necessita"
+  },
+  {
+    "goods_id": 40,
+    "stock_quantity": 901,
+    "warning_threshold": 69,
+    "stock_status": "充足",
+    "remarks": "Aut temporibus consequatur nulla et et ut dolorum "
+  },
+  {
+    "goods_id": 41,
+    "stock_quantity": 196,
+    "warning_threshold": 16,
+    "stock_status": "充足",
+    "remarks": "Excepturi nobis accusamus quis."
+  },
+  {
+    "goods_id": 42,
+    "stock_quantity": 311,
+    "warning_threshold": 91,
+    "stock_status": "充足",
+    "remarks": "Ut modi cum."
+  },
+  {
+    "goods_id": 43,
+    "stock_quantity": 754,
+    "warning_threshold": 85,
+    "stock_status": "充足",
+    "remarks": "Est libero minus sit ratione perspiciatis itaque i"
+  },
+  {
+    "goods_id": 44,
+    "stock_quantity": 180,
+    "warning_threshold": 88,
+    "stock_status": "充足",
+    "remarks": "Explicabo dolorem voluptatum."
+  },
+  {
+    "goods_id": 45,
+    "stock_quantity": 984,
+    "warning_threshold": 12,
+    "stock_status": "充足",
+    "remarks": "Ea est eum eum consequatur quam tempore."
+  },
+  {
+    "goods_id": 46,
+    "stock_quantity": 646,
+    "warning_threshold": 95,
+    "stock_status": "充足",
+    "remarks": "Quisquam nihil architecto quibusdam consequatur qu"
+  },
+  {
+    "goods_id": 47,
+    "stock_quantity": 105,
+    "warning_threshold": 16,
+    "stock_status": "充足",
+    "remarks": "Numquam aliquam sit occaecati asperiores."
+  },
+  {
+    "goods_id": 48,
+    "stock_quantity": 248,
+    "warning_threshold": 64,
+    "stock_status": "充足",
+    "remarks": "Ipsa doloribus cum eos ipsa."
+  },
+  {
+    "goods_id": 49,
+    "stock_quantity": 2,
+    "warning_threshold": 35,
+    "stock_status": "紧张",
+    "remarks": "Aut quaerat impedit impedit nihil reprehenderit vo"
+  },
+  {
+    "goods_id": 50,
+    "stock_quantity": 408,
+    "warning_threshold": 44,
+    "stock_status": "充足",
+    "remarks": "Omnis similique et id."
+  }
+]

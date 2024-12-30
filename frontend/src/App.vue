@@ -2,7 +2,7 @@
   <div class="app-container">
     <Layout v-if="isLoggedIn">
       <router-view v-slot="{ Component }">
-        <transition name="el-zoom-in-center" mode="out-in" :duration="250">
+        <transition name="el-zoom-in-center" mode="out-in" :duration="200">
           <keep-alive :include="['Home','Personal','Goods','Purchase','Sales','Stock','Employee',]">
             <component :is="Component"></component>
           </keep-alive>

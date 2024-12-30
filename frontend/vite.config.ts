@@ -27,7 +27,7 @@ export default defineConfig( ({mode}) => {
         '/api': {
           target: envConfig.VITE_API_BASE_URL,
           changeOrigin: true,
-          rewrite: (path) => path.replace(/^\/api/, ''),
+          // rewrite: (path) => path.replace(/^\/api/, ''), // 重写路径,此处由于后端设置/api路由代理，故不必要
           websockets: true, // 代理 WebSocket
           secure: false, // 在开发环境中跳过 SSL 证书验证
         }

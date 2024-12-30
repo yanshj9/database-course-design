@@ -1,5 +1,5 @@
 <template>
-    <div>
+    <div v-if="userStore.isSuperAdmin">
         <el-text size="large">员工信息</el-text>
         <el-divider style="margin: 10px 0;"></el-divider>
         <el-form :model="queryForm" label-width="120px" style="max-width: 100%; margin: 0 auto;">
@@ -16,7 +16,7 @@
                 </el-col>
                 <el-col :span="6">
                     <el-form-item label="权限">
-                        <el-select v-model="queryForm.permission_level as number" placeholder="请选择权限">
+                        <el-select v-model="queryForm.permission_level as number" placeholder="请选择权限" clearable>
                             <el-option label="超级管理员" :value="0"></el-option>
                             <el-option label="普通管理员" :value="1"></el-option>
                         </el-select>
@@ -29,7 +29,7 @@
                 </el-col>
                 <el-col :span="6">
                     <el-form-item label="性别">
-                        <el-select v-model="queryForm.gender as boolean" placeholder="请选择性别">
+                        <el-select v-model="queryForm.gender as boolean" placeholder="请选择性别" clearable>
                             <el-option label="男" :value="true"></el-option>
                             <el-option label="女" :value="false"></el-option>
                         </el-select>
@@ -59,26 +59,26 @@
         </el-form>
         <el-divider style="margin: 10px 0;"></el-divider>
         <el-table :data="paginatedEmployeeList" v-if="paginatedEmployeeList.length > 0">
-            <el-table-column prop="account_id" label="账号ID"></el-table-column>
-            <el-table-column prop="account_nickname" label="昵称"></el-table-column>
-            <el-table-column prop="account_password" label="密码">
+            <el-table-column prop="account_id" label="账号ID" sortable></el-table-column>
+            <el-table-column prop="account_nickname" label="昵称" sortable></el-table-column>
+            <el-table-column prop="account_password" label="密码" sortable>
                 <template #default="scope">
                     <el-input v-model="scope.row.account_password" type="password" show-password readonly></el-input>
                 </template>
             </el-table-column>
-            <el-table-column prop="permission_level" label="权限">
+            <el-table-column prop="permission_level" label="权限" sortable>
                 <template #default="scope">
                     <el-tag>{{ scope.row.permission_level === 0 ? '超级管理员' : '普通管理员' }}</el-tag>
                 </template>
             </el-table-column>
-            <el-table-column prop="full_name" label="姓名"></el-table-column>
-            <el-table-column prop="gender" label="性别">
+            <el-table-column prop="full_name" label="姓名" sortable></el-table-column>
+            <el-table-column prop="gender" label="性别" sortable>
                 <template #default="scope">
                     <el-tag>{{ scope.row.gender ? '男' : '女' }}</el-tag>
                 </template>
             </el-table-column>
-            <el-table-column prop="contact_info" label="联系方式"></el-table-column>
-            <el-table-column prop="remarks" label="备注"></el-table-column>
+            <el-table-column prop="contact_info" label="联系方式" sortable></el-table-column>
+            <el-table-column prop="remarks" label="备注" sortable></el-table-column>
             <el-table-column label="操作">
                 <template #default="scope">
                     <el-container style="width: 4.5rem;">
@@ -103,6 +103,9 @@
         <EditDialog ref="editEmployeeDialog" @refresh="searchEmployee" />
         <DeleteDialog ref="deleteEmployeeDialog" @refresh="searchEmployee" />
     </div>
+    <div v-else>
+        <el-empty description="您没有权限访问此页面"></el-empty>
+    </div>
 </template>
 
 <script setup lang="ts">
@@ -114,6 +117,9 @@ import EditDialog from '@/components/EditDialog.vue';
 import DeleteDialog from '@/components/DeleteDialog.vue';
 import type { EmployeeQueryForm, Employee, FormItem } from '@/types/interface';
 import { Delete, Edit, Plus, Search } from '@element-plus/icons-vue';
+import { useUserStore } from '@/stores/user';
+
+const userStore = useUserStore();
 
 const queryForm = reactive<EmployeeQueryForm>({
     account_id: null as any,
@@ -137,6 +143,9 @@ const pageSize = ref(10);
 const loading = ref(false);
 
 const paginatedEmployeeList = computed(() => {
+    if (!employeeList.value || employeeList.value.length === 0) {
+        return [];
+    }
     const start = (currentPage.value - 1) * pageSize.value;
     const end = start + pageSize.value;
     return employeeList.value.slice(start, end);
@@ -357,7 +366,6 @@ function openDeleteDialog(row: Employee) {
 }
 
 onMounted(() => {
-    // 初始化时加载数据
     searchEmployee();
 });
 </script>

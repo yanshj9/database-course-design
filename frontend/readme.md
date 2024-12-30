@@ -22,6 +22,8 @@ npm run dev
 
 ### 2.3 构建生产环境
 
+此处暂未配置。
+
 ```bash
 npm run build:prod
 ```
@@ -53,7 +55,8 @@ frontend/
 │   │   └── index.js            # 路由定义
 │   ├── types/                  # 类型定义
 │   ├── stores/                 # 状态管理目录
-│   │   └── stockCount.ts       # 库存数量状态管理
+│   │   └── stockCount.ts       # 库存数量状态管理,当前查询界面的缺货、紧张商品种类数量
+│   ├── utils/                  # 验证是否超级管理员，被 user.ts index.ts使用
 │   ├── views/                  # 视图组件目录
 │   │   ├── Home.vue            # 首页
 │   │   ├── Personal.vue        # 个人信息页面
@@ -67,7 +70,7 @@ frontend/
 │   ├── App.vue                 # 根组件
 │   └── main.ts                 # 项目入口文件
 ├── .env.dev                    # 开发环境配置文件
-├── .env.prod                   # 生产环境配置文件
+├── .env.prod                   # 生产环境配置文件，暂不使用
 ├── index.html                  # 项目入口 HTML 文件
 ├── package.json                # 项目依赖管理文件
 ├── tsconfig.json               # TypeScript 配置文件
@@ -104,6 +107,8 @@ frontend/
 
 ## 5. API 汇总
 
+关于API请求中的 page: 1, pageSize: 1000 参数，暂时不使用，留作备用。
+
 ### 5.1 Login
 
 #### 5.1.1 验证账号
@@ -138,13 +143,27 @@ const form = reactive({
 
 **方法:** `get`
 
-**响应：**
+**参数：**
 
 ```json
+params: {
+        username: localStorage.getItem('username'),
+        password: localStorage.getItem('password')
+}
+```
+
+**响应：**
+
+```
 {
-  account_id: 1,
-  account_nickname: '用户A',
-  // ...其他字段
+    account_id: null as any,
+    account_nickname: '',
+    account_password: '',
+    permission_level: null ,
+    full_name: '',
+    gender: null,
+    contact_info: '',
+    remarks: ''
 }
 ```
 
@@ -190,6 +209,11 @@ const queryForm = reactive({
   goods_type: '',
   remarks: ''
 });
+params: {
+	..queryForm,
+        page: 1,
+        pageSize: 1000 // 假设最大查询1000条数据
+}
 ```
 
 **响应：**
@@ -280,6 +304,7 @@ const formData = {
 ```ts
 const field = 'goods_name';
 const queryString = '商品A';
+params: { field, query: queryString }
 ```
 
 **响应：**
@@ -607,7 +632,6 @@ const formData = {
   goods_name: '商品A',
   warning_threshold: 10,
   stock_quantity: 100,
-  stock_status: '充足',
   remarks: '备注A'
 };
 ```
@@ -634,7 +658,6 @@ const formData = {
   goods_name: '商品A',
   warning_threshold: 10,
   stock_quantity: 100,
-  stock_status: '充足',
   remarks: '备注A'
 };
 ```
@@ -699,9 +722,7 @@ const queryString = '商品A';
 ```ts
 const queryForm = reactive({
   account_id: null,
-  account_nickname: '',
-  account_password: '',
-  permission_level: null,
+  account_nickname: '',  permission_level: null,
   full_name: '',
   gender: null,
   contact_info: '',

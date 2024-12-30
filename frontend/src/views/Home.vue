@@ -11,7 +11,7 @@
             <el-text tag="b" type="success" size="large" class="gradient-text">
                 欢迎来到中大超市库存管理系统！
             </el-text>
-            <el-button @click="sendDataToBackend">click</el-button>
+            <!-- <el-button @click="sendDataToBackend">click</el-button>
             <p>姓名: {{ responseData.name }}</p>
             <p>年龄: {{ responseData.age }}</p>
             <p>附加信息: {{ responseData.additionalInfo }}</p>
@@ -20,57 +20,58 @@
                 <div v-show="show" class="gradient-text">hello</div>
             </transition> 
             <el-button @click="show = !show">click</el-button>
-            <el-button plain @click="open">Click to open the Message Box</el-button>
+            <el-button plain @click="open">Click to open the Message Box</el-button> -->
         </el-container>
     </div>
 </template>
 
 <script setup lang="ts">
-import axios from 'axios';
-import { ElMessage,ElMessageBox } from 'element-plus';
-let show = ref(true);
-const responseData = ref({name:"aaa", age:9,
-                        additionalInfo: 'This is some additional information',
-                        currentTime: new Date().toISOString()});
-async function sendDataToBackend() {
-    const dataToSend = {
-        name: 'John Doe',
-        age: 30,
-    };
-    try {
+// // test
+// import axios from 'axios';
+// import { ElMessage,ElMessageBox } from 'element-plus';
+// let show = ref(true);
+// const responseData = ref({name:"aaa", age:9,
+//                         additionalInfo: 'This is some additional information',
+//                         currentTime: new Date().toISOString()});
+// async function sendDataToBackend() {
+//     const dataToSend = {
+//         name: 'John Doe',
+//         age: 30,
+//     };
+//     try {
         
-        // axios.defaults.baseURL = 'https://localhost:3000';
-        console.log("Sending data to backend...",axios.defaults);
-        const result = await axios.post('/api/data', dataToSend, );
-        responseData.value = result.data;
-        console.log("Received response from backend:", result.data);
-    } catch (error) {
-        console.error("Error sending data to backend:", error);
-    }
-}
-const open = () => {
-  ElMessageBox.confirm(
-    'proxy will permanently delete the file. Continue?',
-    'Warning',
-    {
-      confirmButtonText: 'OK',
-      cancelButtonText: 'Cancel',
-      type: 'warning',
-    }
-  )
-    .then(() => {
-      ElMessage({
-        type: 'success',
-        message: 'Delete completed',
-      })
-    })
-    .catch(() => {
-      ElMessage({
-        type: 'info',
-        message: 'Delete canceled',
-      })
-    })
-}
+//         // axios.defaults.baseURL = 'https://localhost:3000';
+//         console.log("Sending data to backend...",axios.defaults);
+//         const result = await axios.post('/api/data', dataToSend, );
+//         responseData.value = result.data;
+//         console.log("Received response from backend:", result.data);
+//     } catch (error) {
+//         console.error("Error sending data to backend:", error);
+//     }
+// }
+// const open = () => {
+//   ElMessageBox.confirm(
+//     'proxy will permanently delete the file. Continue?',
+//     'Warning',
+//     {
+//       confirmButtonText: 'OK',
+//       cancelButtonText: 'Cancel',
+//       type: 'warning',
+//     }
+//   )
+//     .then(() => {
+//       ElMessage({
+//         type: 'success',
+//         message: 'Delete completed',
+//       })
+//     })
+//     .catch(() => {
+//       ElMessage({
+//         type: 'info',
+//         message: 'Delete canceled',
+//       })
+//     })
+// }
 </script>
 
 <style scoped>

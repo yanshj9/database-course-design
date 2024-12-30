@@ -37,11 +37,12 @@
             </el-row>
         </el-form>
         <el-divider style="margin: 10px 0;"></el-divider>
+        
         <el-table :data="paginatedGoodsList" v-if="paginatedGoodsList.length > 0">
-            <el-table-column prop="goods_id" label="商品ID"></el-table-column>
-            <el-table-column prop="goods_name" label="名字"></el-table-column>
-            <el-table-column prop="goods_type" label="类别"></el-table-column>
-            <el-table-column prop="remarks" label="备注"></el-table-column>
+            <el-table-column prop="goods_id" label="商品ID" sortable></el-table-column>
+            <el-table-column prop="goods_name" label="名字" sortable></el-table-column>
+            <el-table-column prop="goods_type" label="类别" sortable></el-table-column>
+            <el-table-column prop="remarks" label="备注" sortable></el-table-column>
             <el-table-column label="操作">
                 <template #default="scope">
                     <el-container style="width: 4.5rem;">
@@ -97,6 +98,9 @@ const loading = ref(false);
 
 // 分页数据
 const paginatedGoodsList = computed(() => {
+    if (!goodsList.value || goodsList.value.length === 0) {
+        return [];
+    }
     const start = (currentPage.value - 1) * pageSize.value;
     const end = start + pageSize.value;
     return goodsList.value.slice(start, end);

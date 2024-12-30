@@ -21,7 +21,7 @@
                 </el-col>
                 <el-col :span="6">
                     <el-form-item label="库存状态">
-                        <el-select v-model="queryForm.stock_status" placeholder="请选择库存状态">
+                        <el-select v-model="queryForm.stock_status" placeholder="请选择库存状态" clearable>
                             <el-option label="充足" value="充足"></el-option>
                             <el-option label="紧张" value="紧张"></el-option>
                             <el-option label="缺货" value="缺货"></el-option>
@@ -59,7 +59,7 @@
             <el-col :span="12">
                 <el-card>
                     <div slot="header">
-                        <el-badge :value="stockCountStore.outOfStockCount" class="badge" type="danger" :offset="[10,5]">
+                        <el-badge :value="stockCountStore.lowStockCount" class="badge" type="danger" :offset="[10,5]">
                             <span>紧张商品种类数量</span>
                         </el-badge>
                     </div>
@@ -67,12 +67,12 @@
             </el-col>
         </el-row>
         <el-divider style="margin: 0px 0;"></el-divider>
-        <el-table :data="paginatedStockList" v-if="paginatedStockList.length > 0">
-            <el-table-column prop="goods_id" label="商品ID"></el-table-column>
-            <el-table-column prop="goods_name" label="名字"></el-table-column>
-            <el-table-column prop="warning_threshold" label="预警阈值"></el-table-column>
-            <el-table-column prop="stock_quantity" label="库存数量"></el-table-column>
-            <el-table-column prop="stock_status" label="库存状态">
+        <el-table :data="paginatedStockList" v-if="paginatedStockList.length > 0" :row-class-name="tableRowClassName">
+            <el-table-column prop="goods_id" label="商品ID" sortable></el-table-column>
+            <el-table-column prop="goods_name" label="名字" sortable></el-table-column>
+            <el-table-column prop="warning_threshold" label="预警阈值" sortable></el-table-column>
+            <el-table-column prop="stock_quantity" label="库存数量" sortable></el-table-column>
+            <el-table-column prop="stock_status" label="库存状态" sortable>
                 <template #default="scope">
                     <el-icon :color="getStatus(scope.row.stock_status).color" size="large" style="vertical-align: -25%;">
                             <component :is="getStatus(scope.row.stock_status).icon"></component>
@@ -82,7 +82,7 @@
                     </el-tag>
                 </template>
             </el-table-column>
-            <el-table-column prop="remarks" label="备注"></el-table-column>
+            <el-table-column prop="remarks" label="备注" sortable></el-table-column>
             <el-table-column label="操作">
                 <template #default="scope">
                     <el-container style="width: 4.5rem;">
@@ -140,6 +140,9 @@ const loading = ref(false);
 
 // 分页后的库存列表
 const paginatedStockList = computed(() => {
+    if (!stockList.value || stockList.value.length === 0) {
+        return [];
+    }
     const start = (currentPage.value - 1) * pageSize.value;
     const end = start + pageSize.value;
     return stockList.value.slice(start, end);
@@ -188,9 +191,9 @@ async function searchStock() {
         currentPage.value = 1;
         updateStockCount();
         ElMessage.success('查询库存信息成功');
-    } catch (error) {
+    } catch (error: any) {
         console.error('查询库存信息失败:', error);
-        ElMessage.error('查询库存信息失败');
+        ElMessage.error('查询库存信息失败' + error.response.data.error);
     } finally {
         loading.value = false;
     }
@@ -248,10 +251,10 @@ function openAddDialog() {
                 });
                 addStockDialog.value.visible = false;
                 searchStock();
-            } catch (error) {
+            } catch (error: any) {
                 console.error('操作失败:', error);
                 ElMessage({
-                    message: '操作失败',
+                    message: '操作失败 ' + error.response.data.error,
                     type: 'error',
                 });
             }
@@ -298,10 +301,10 @@ function openEditDialog(row: Stock) {
                 });
                 editStockDialog.value.visible = false;
                 searchStock();
-            } catch (error) {
+            } catch (error: any) {
                 console.error('操作失败:', error);
                 ElMessage({
-                    message: '操作失败',
+                    message: '操作失败 ' + error.response.data.error,
                     type: 'error',
                 });
             }
@@ -331,10 +334,10 @@ function openDeleteDialog(row: Stock) {
                 });
                 deleteStockDialog.value.visible = false;
                 searchStock();
-            } catch (error) {
+            } catch (error: any) {
                 console.error('操作失败:', error);
                 ElMessage({
-                    message: '操作失败',
+                    message: '操作失败 ' + error.response.data.error,
                     type: 'error',
                 });
             }
@@ -356,6 +359,18 @@ function getStatus(status: string) {
     }
 }
 
+// 根据库存状态设置行的样式
+function tableRowClassName({ row }: { row: any }) {
+    if (row.stock_status === '缺货') {
+        return 'row-out-of-stock';
+    } else if (row.stock_status === '紧张') {
+        return 'row-low-stock';
+    } else if (row.stock_status === '充足') {
+        return 'row-in-stock';
+    }
+    return '';
+}
+
 onMounted(() => {
     // 初始化时加载数据
     searchStock();
@@ -375,5 +390,19 @@ onMounted(() => {
 }
 .el-form-item .el-form-item__label {
     padding-right: 20px;
+}
+/* 必须deep */
+:deep() .el-table .row-out-of-stock {
+    background-color: #f8d7da; 
+}
+:deep() .el-table .row-low-stock {
+    background-color: #fff3cd;
+}
+:deep() .el-table .row-in-stock {
+    background-color: #d1e7dd;
+}
+/* 必须important */
+:deep() .el-table tbody tr:hover>td { 
+    background-color:#c2e8f9!important;
 }
 </style>
