@@ -22,7 +22,7 @@ npm run dev
 
 ### 2.3 构建生产环境
 
-此处暂未配置。
+此处暂未配置具体生产环境，可根据需要自行填写。
 
 ```bash
 npm run build:prod

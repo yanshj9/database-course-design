@@ -2,7 +2,26 @@
 
 ## 1. 介绍
 
-中山大学大三数据库课程设计开发项目，由 ysj 和 ycy 两人，基于 Postgresql 数据库和 Vue 前端开发软件，实现一个超市库存管理系统。本项目于2025年1月6日开源。
+中山大学大三数据库课程设计开发项目，由 ysj 和 ycy 两人，基于 Postgresql 数据库和 Vue 前端开发软件，实现一个超市库存管理系统。本项目于2025年1月6日开源。项目代码地址为 [超市库存管理系统](https://gitee.com/yanshj9/database-course-design)。
+
+### 如何启动此项目
+
+首先你需要确保电脑上安装了 Node.js 和 npm，并可以正常执行命令，然后：
+
+1. 克隆代码到本地，进入 frontend 目录，安装依赖， `npm install`；然后运行， `npm run dev`；在终端可以看到代码运行的地址， `Local:   https://localhost:8080/`。
+2. 进入 backend 目录，安装依赖， `npm install`；然后运行， `npm run start`；在终端可以看到后端代码运行的地址， `Server is running on https://localhost:3000`。如果显示缺少 bcrypt ，执行 `npm install bcrypt@latest` 命令安装。
+
+当后端前端同时运行，代码正常，你可以进入网址，但系统仍无法工作，因为没有配置数据库。你还需要进行以下更改：
+
+1. 请新建一个空的 postgresql 数据库，然后进入 backend 目录，在 `config` 文件夹下的 `default.json` 文件，修改 "db" 数据库配置更改为本地数据库配置。
+2. 然后在 backend 目录下，执行 `node data/insertData.js` 命令，在数据库中插入初始数据(data 文件夹下的txt数据，这个文件也包括清空数据功能)。
+3. 现在重新运行前端和后端代码，系统即可正常工作。
+
+需要注意的是，在对应网址上，你会看到https协议是红色斜杠的，这是因为我使用了自签名证书，只在本地有效，属于正常情况；如果你希望使用https协议，可以考虑使用 mkcert 生成本地根证书或者使用正规的证书，然后在前端的 vite.config.ts 中修改 https 协议的证书部分，在后端的 config 下修改 https 协议证书配置。
+
+如果你希望在不同电脑上分别运行前端和后端，请修改前端的 vite.config.ts 中的 proxy，后端的 config/default.json 中的cors配置。
+
+更多详细信息可见前端和后端的 README.md。
 
 ## 2. 课程设计目的
 
@@ -59,7 +78,7 @@
 
 项目小组包括两人，ysj 和 ycy。分工如下：
 
-* ysj（学号为X）：参与系统的设计，包括需求分析、设计系统结构图、系统功能模块图、E-R 图、数据库模式、数据库的保护、用户界面。主要负责项目结构管理、文档撰写、前端开发、后端代码重构设计，后端测试数据生成，系统功能测试等。
+* ysj（学号为X）：参与系统的设计，包括需求分析、设计系统结构图、系统功能模块图、E-R 图、数据库模式、数据库的保护、用户界面。主要负责项目结构管理、文档撰写维护、前端开发设计、后端代码重构设计，后端测试数据生成，系统功能测试等。
 * ycy（学号为X）：参与系统的设计，包括需求分析、设计系统结构图、系统功能模块图、E-R 图、数据库模式、数据库的保护、用户界面，主要负责后端开发，前后端API的实现，并参与系统功能测试等。
 
 ### 5.2 概要设计
@@ -589,18 +608,18 @@ X
 
 ### 8. 参考文献
 
-[库存管理系统](https://blog.csdn.net/m0_57002951/article/details/123246913)
+* [1] [库存管理系统](https://blog.csdn.net/m0_57002951/article/details/123246913)
 
-[高校成绩管理系统](https://blog.csdn.net/m0_53112875/article/details/124891844)
+* [2] [高校成绩管理系统](https://blog.csdn.net/m0_53112875/article/details/124891844)
 
-[火车票管理系统](https://blog.csdn.net/qq_66725576/article/details/128789547)
+* [3] [火车票管理系统](https://blog.csdn.net/qq_66725576/article/details/128789547)
 
-[三大范式](https://blog.csdn.net/ddzzz_/article/details/119277573)
+* [4] [三大范式](https://blog.csdn.net/ddzzz_/article/details/119277573)
 
-[在你的 React 应用程序中开始使用PostgreSQL](https://devpress.csdn.net/postgresql/62f97b7a7e6682346618d2f9.html)
+* [5] [在你的 React 应用程序中开始使用PostgreSQL](https://devpress.csdn.net/postgresql/62f97b7a7e6682346618d2f9.html)
 
-[首页 – Node Postgres 中文网 (nodejs.cn)](https://pg.nodejs.cn/)
+* [6] [首页 – Node Postgres 中文网 (nodejs.cn)](https://pg.nodejs.cn/)
 
-[Introduction | Vue.js (vuejs.org)](https://vuejs.org/guide/introduction.html)
+* [7] [Introduction | Vue.js (vuejs.org)](https://vuejs.org/guide/introduction.html)
 
-[Overview 组件总览 | Element Plus (element-plus.org)](https://element-plus.org/zh-CN/component/overview.html)
+* [8] [Overview 组件总览 | Element Plus (element-plus.org)](https://element-plus.org/zh-CN/component/overview.html)
